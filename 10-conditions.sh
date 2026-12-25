@@ -17,4 +17,4 @@ else
     echo "Distinction"
 fi  #says script finish 
 
-echo "Promoted to next Class"
+echo "end"
